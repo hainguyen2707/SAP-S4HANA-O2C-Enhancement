@@ -17,4 +17,6 @@ App 4:Management O2C Dashboard (SAP Fiori)
 <img width="1906" height="847" alt="image" src="https://github.com/user-attachments/assets/b9f2a9f6-2f5f-4a1e-8e41-55c85c34f9d8" />
 <img width="1877" height="862" alt="image" src="https://github.com/user-attachments/assets/b4a441c2-4d36-4926-be79-4e5925d104f0" />
 <img width="1885" height="871" alt="image" src="https://github.com/user-attachments/assets/5b9a32f3-cffc-43b4-bf9f-d692a3c0ddde" />
+WorkFlow:
+<img width="682" height="772" alt="image" src="https://github.com/user-attachments/assets/2f7a585c-49a7-4785-a5b6-af9f7ec3de4b" />
 
